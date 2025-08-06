@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+/* Times New Roman Typography System */
+body {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  line-height: 1.6;
+  letter-spacing: 0.01em;
+  color: #2c3e50;
+  text-rendering: optimizeLegibility;
+}
+
+/* Times New Roman headings */
+.elegant-heading {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: #1a202c;
+  font-size: 1.05em;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Times New Roman serif text */
+.elegant-serif {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 400;
+  letter-spacing: 0.015em;
+  line-height: 1.65;
+  color: #2c3e50;
+}
+
+/* Times New Roman display text */
+.elegant-display {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  color: #1a202c;
+}
